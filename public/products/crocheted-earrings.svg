@@ -1,0 +1,10 @@
+<svg width="640" height="800" viewBox="0 0 640 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="800" fill="#F7EFE9"/>
+  <circle cx="205" cy="290" r="95" stroke="#7B4B4B" stroke-width="14" fill="#FFF9F4"/>
+  <circle cx="435" cy="290" r="95" stroke="#7B4B4B" stroke-width="14" fill="#FFF9F4"/>
+  <path d="M205 185V140" stroke="#7B4B4B" stroke-width="12" stroke-linecap="round"/>
+  <path d="M435 185V140" stroke="#7B4B4B" stroke-width="12" stroke-linecap="round"/>
+  <path d="M164 286C189 334 221 334 246 286" stroke="#C18D67" stroke-width="12" stroke-linecap="round"/>
+  <path d="M394 286C419 334 451 334 476 286" stroke="#C18D67" stroke-width="12" stroke-linecap="round"/>
+  <text x="320" y="700" text-anchor="middle" fill="#6A4A4A" font-family="Georgia" font-size="40">Crocheted Earrings</text>
+</svg>

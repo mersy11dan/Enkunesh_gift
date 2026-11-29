@@ -1,0 +1,354 @@
+:root {
+  --brand: #7b4b4b;
+  --brand-ink: #4f2d2d;
+  --bg: #f8f4f1;
+  --panel: #fffdfb;
+  --line: #e5d8cf;
+  --text: #2f2323;
+  --muted: #5f4f4f;
+  --focus: #1f5fbf;
+  --shadow: 0 12px 30px rgba(45, 26, 26, 0.08);
+  --radius: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.5;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(circle at 20% 20%, rgba(123, 75, 75, 0.07), transparent 35%),
+    radial-gradient(circle at 80% 10%, rgba(123, 75, 75, 0.06), transparent 32%),
+    radial-gradient(circle at 70% 75%, rgba(123, 75, 75, 0.05), transparent 33%);
+  pointer-events: none;
+  z-index: -3;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  background: var(--panel);
+  color: var(--brand-ink);
+  border: 2px solid var(--brand);
+  border-radius: 12px;
+  padding: 0.5rem 0.75rem;
+  z-index: 30;
+}
+
+.floating-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: -2;
+}
+
+.float-item {
+  position: absolute;
+  top: -15%;
+  color: rgba(123, 75, 75, 0.26);
+  user-select: none;
+  will-change: transform, opacity;
+  animation-name: drift-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.float-item.item-note {
+  opacity: 0.36;
+}
+
+@keyframes drift-fall {
+  0% {
+    transform: translate3d(0, -8vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+
+  12% {
+    opacity: 0.55;
+  }
+
+  88% {
+    opacity: 0.45;
+  }
+
+  100% {
+    transform: translate3d(var(--drift-x, 0px), 108vh, 0) rotate(var(--drift-r, 90deg));
+    opacity: 0;
+  }
+}
+
+.site-main,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+.section {
+  padding: 2.4rem 1rem;
+}
+
+.section-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.hero {
+  padding-top: 4rem;
+  padding-bottom: 3rem;
+}
+
+.hero-inner {
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: clamp(0.75rem, 2.4vw, 0.85rem);
+}
+
+.brand-title,
+.section-title {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  color: var(--brand-ink);
+  margin: 0.6rem 0;
+}
+
+.brand-title {
+  font-size: clamp(2.5rem, 14vw, 5.8rem);
+  letter-spacing: 0.04em;
+  line-height: 0.95;
+}
+
+.hero-tagline {
+  margin: 0 auto;
+  max-width: 38ch;
+  font-size: clamp(1rem, 3.9vw, 1.35rem);
+  color: var(--muted);
+}
+
+.hero-actions,
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-top: 1.4rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.72rem 1.25rem;
+  font-size: 0.97rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  text-decoration: none;
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+.btn:focus-visible,
+.telegram-link:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.btn-primary {
+  background: var(--brand);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  background: #694040;
+}
+
+.btn-secondary {
+  background: #f0e7e1;
+  color: #7a6565;
+  border-color: #d9c5b8;
+  cursor: not-allowed;
+}
+
+.section-title {
+  font-size: clamp(1.9rem, 8vw, 3rem);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.step-card {
+  background: rgba(255, 253, 251, 0.9);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+  padding: 1rem;
+  min-height: 126px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  justify-content: center;
+  text-align: center;
+}
+
+.step-icon {
+  font-size: 1.65rem;
+}
+
+.step-card h3 {
+  margin: 0;
+  font-weight: 600;
+  font-size: clamp(1rem, 3.8vw, 1.15rem);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+
+.product-card {
+  position: relative;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 14px;
+  overflow: clip;
+  box-shadow: var(--shadow);
+}
+
+.product-card img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+
+.example-tag {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 2;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #d9c5b8;
+  color: var(--brand-ink);
+  border-radius: 999px;
+  padding: 0.2rem 0.5rem;
+}
+
+.products-note {
+  text-align: center;
+  color: var(--muted);
+  margin-top: 1rem;
+  margin-bottom: 0;
+}
+
+.site-footer {
+  background: rgba(255, 252, 249, 0.84);
+  border-top: 1px solid var(--line);
+  margin-top: 1.4rem;
+}
+
+.footer-inner {
+  text-align: center;
+  max-width: 760px;
+}
+
+.footer-inner p {
+  margin: 0 auto;
+  max-width: 52ch;
+  color: var(--muted);
+}
+
+.telegram-link {
+  color: var(--brand-ink);
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+@media (min-width: 680px) {
+  .section {
+    padding: 3.2rem 1.4rem;
+  }
+
+  .steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 980px) {
+  .hero {
+    padding-top: 5.6rem;
+    padding-bottom: 4rem;
+  }
+
+  .section {
+    padding: 4.2rem 1.8rem;
+  }
+
+  .step-card {
+    min-height: 156px;
+    padding: 1.2rem;
+  }
+
+  .btn {
+    padding: 0.82rem 1.45rem;
+    font-size: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+
+  .float-item {
+    animation: none !important;
+    opacity: 0.26;
+  }
+}
