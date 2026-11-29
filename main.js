@@ -1,4 +1,4 @@
-const TELEGRAM_CHANNEL_URL = "https://t.me/+sn2XE3ZtCfo4YTNk"; // TODO: replace with the real channel
+const TELEGRAM_CHANNEL_URL = "https://t.me/+sn2XE3ZtCfo4YTNk";
 
 const FALLING_ITEMS = [
   { label: "◍", className: "item-earring" },
