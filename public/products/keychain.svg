@@ -1,8 +1,0 @@
-<svg width="640" height="800" viewBox="0 0 640 800" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="640" height="800" fill="#F5EFEA"/>
-  <circle cx="320" cy="190" r="85" stroke="#7B4B4B" stroke-width="14" fill="#FFFCF8"/>
-  <rect x="286" y="270" width="68" height="210" rx="34" fill="#7B4B4B" opacity="0.85"/>
-  <path d="M210 490C210 430 430 430 430 490V620C430 680 210 680 210 620V490Z" fill="#D3B39B"/>
-  <circle cx="320" cy="565" r="48" fill="#FFF7F1" stroke="#7B4B4B" stroke-width="8"/>
-  <text x="320" y="700" text-anchor="middle" fill="#6A4A4A" font-family="Georgia" font-size="40">Handmade Keychain</text>
-</svg>

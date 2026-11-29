@@ -1,9 +1,9 @@
 const TELEGRAM_CHANNEL_URL = "https://t.me/+sn2XE3ZtCfo4YTNk";
 
 const FALLING_ITEMS = [
-  { label: "◍", className: "item-earring" },
-  { label: "✿", className: "item-keychain" },
-  { label: "✉", className: "item-note" },
+  { src: "./public/products/candy-wrapped-jelly.jpg", alt: "" },
+  { src: "./public/products/flower-keychains.jpg", alt: "" },
+  { src: "./public/products/sticky-note-smile.jpg", alt: "" },
 ];
 
 function wireOrderButtons() {
@@ -19,21 +19,26 @@ function wireOrderButtons() {
 }
 
 function createFloatingItem(index) {
-  const node = document.createElement("span");
+  const node = document.createElement("figure");
   const type = FALLING_ITEMS[index % FALLING_ITEMS.length];
+  const photo = document.createElement("img");
 
-  node.className = `float-item ${type.className}`;
-  node.textContent = type.label;
+  node.className = "float-item float-photo";
+  photo.src = type.src;
+  photo.alt = type.alt;
+  photo.loading = "lazy";
+  photo.decoding = "async";
+  node.appendChild(photo);
 
   const left = Math.random() * 98;
   const duration = 16 + Math.random() * 14;
   const delay = -1 * (Math.random() * duration);
   const driftX = -28 + Math.random() * 56;
   const driftR = -80 + Math.random() * 160;
-  const size = 16 + Math.random() * 15;
+  const size = 40 + Math.random() * 24;
 
   node.style.left = `${left}%`;
-  node.style.fontSize = `${size}px`;
+  node.style.setProperty("--float-size", `${size}px`);
   node.style.animationDuration = `${duration}s`;
   node.style.animationDelay = `${delay}s`;
   node.style.setProperty("--drift-x", `${driftX}px`);
@@ -47,7 +52,7 @@ function mountAnimatedBackground() {
   if (!bg) return;
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const count = reducedMotion ? 9 : 16;
+  const count = reducedMotion ? 7 : 11;
 
   for (let i = 0; i < count; i += 1) {
     const item = createFloatingItem(i);
