@@ -1,6 +1,6 @@
 const TELEGRAM_CHANNEL_URL = "https://t.me/+sn2XE3ZtCfo4YTNk";
 const FLOATING_ITEM_COUNT = 11;
-const FLOATING_DURATION_MIN_SECONDS = 18;
+const FLOATING_DURATION_MIN_SECONDS = 20;
 const FLOATING_DURATION_RANGE_SECONDS = 14;
 
 const FALLING_ITEMS = [
@@ -36,8 +36,8 @@ function createFloatingItem(index) {
   const left = Math.random() * 98;
   const duration = FLOATING_DURATION_MIN_SECONDS + Math.random() * FLOATING_DURATION_RANGE_SECONDS;
   const delay = -1 * (Math.random() * duration);
-  const driftX = -28 + Math.random() * 56;
-  const driftR = -80 + Math.random() * 160;
+  const driftX = -34 + Math.random() * 68;
+  const driftR = -55 + Math.random() * 110;
   const size = 40 + Math.random() * 24;
 
   node.style.left = `${left}%`;

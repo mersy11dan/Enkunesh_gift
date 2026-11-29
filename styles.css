@@ -95,6 +95,7 @@ body::before {
   background: rgba(255, 255, 255, 0.74);
   box-shadow: 0 6px 20px rgba(63, 35, 35, 0.08);
   opacity: 0.26;
+  transform-origin: center center;
 }
 
 .float-photo img {
@@ -107,7 +108,7 @@ body::before {
 
 @keyframes drift-fall {
   0% {
-    transform: translate3d(0, -8vh, 0) rotate(0deg);
+    transform: translate3d(0, -10vh, 0) rotate(0deg) scale(0.95);
     opacity: 0;
   }
 
@@ -115,12 +116,27 @@ body::before {
     opacity: 0.3;
   }
 
+  28% {
+    transform: translate3d(calc(var(--drift-x, 0px) * 0.24), 22vh, 0) rotate(calc(var(--drift-r, 0deg) * 0.24))
+      scale(1);
+  }
+
+  54% {
+    transform: translate3d(calc(var(--drift-x, 0px) * -0.18), 50vh, 0) rotate(calc(var(--drift-r, 0deg) * -0.2))
+      scale(1.02);
+  }
+
+  78% {
+    transform: translate3d(calc(var(--drift-x, 0px) * 0.3), 78vh, 0) rotate(calc(var(--drift-r, 0deg) * 0.34))
+      scale(1);
+  }
+
   88% {
     opacity: 0.26;
   }
 
   100% {
-    transform: translate3d(var(--drift-x, 0px), 108vh, 0) rotate(var(--drift-r, 90deg));
+    transform: translate3d(var(--drift-x, 0px), 110vh, 0) rotate(var(--drift-r, 90deg)) scale(0.96);
     opacity: 0;
   }
 }
