@@ -18,6 +18,8 @@
 #
 # DESIGN RULES
 # 1) One main brand color + soft neutrals only. No gradients.
+# 1.1) Accent palette may be used delicately (small UI details only):
+#      #f49cbb, #fbb02d, #3d2645, #89c2d9, #bacdb0, #c9184a, #03045e
 # 2) Maintain clear visual hierarchy:
 #    - Hero title > Section title > Card title > Body text > Helper text
 # 3) Spacing rhythm:
