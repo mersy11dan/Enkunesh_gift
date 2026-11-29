@@ -1,4 +1,7 @@
 const TELEGRAM_CHANNEL_URL = "https://t.me/+sn2XE3ZtCfo4YTNk";
+const FLOATING_ITEM_COUNT = 11;
+const FLOATING_DURATION_MIN_SECONDS = 18;
+const FLOATING_DURATION_RANGE_SECONDS = 14;
 
 const FALLING_ITEMS = [
   { src: "./public/products/candy-wrapped-jelly.jpg", alt: "" },
@@ -31,7 +34,7 @@ function createFloatingItem(index) {
   node.appendChild(photo);
 
   const left = Math.random() * 98;
-  const duration = 16 + Math.random() * 14;
+  const duration = FLOATING_DURATION_MIN_SECONDS + Math.random() * FLOATING_DURATION_RANGE_SECONDS;
   const delay = -1 * (Math.random() * duration);
   const driftX = -28 + Math.random() * 56;
   const driftR = -80 + Math.random() * 160;
@@ -52,7 +55,7 @@ function mountAnimatedBackground() {
   if (!bg) return;
 
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const count = reducedMotion ? 7 : 11;
+  const count = reducedMotion ? 8 : FLOATING_ITEM_COUNT;
 
   for (let i = 0; i < count; i += 1) {
     const item = createFloatingItem(i);
