@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
@@ -21,11 +21,22 @@
 
     <div class="floating-bg" aria-hidden="true" id="floating-bg"></div>
 
+    <header class="site-header">
+      <div class="section-inner header-inner">
+        <a class="header-brand" href="#main-content">ENKUNESH</a>
+        <nav class="header-nav" aria-label="Primary">
+          <a href="#how-it-works">How it works</a>
+          <a href="#gift-examples">Gift examples</a>
+          <a href="#footer">Contact</a>
+        </nav>
+      </div>
+    </header>
+
     <main id="main-content" class="site-main">
       <section class="hero section" aria-labelledby="hero-title">
         <div class="section-inner hero-inner">
           <p class="eyebrow">Thoughtful gifting, ready to send</p>
-          <h1 id="hero-title" class="brand-title">ENKUNESH</h1>
+          <h1 id="hero-title" class="brand-title plush-title">ENKUNESH</h1>
           <p class="hero-tagline">
             Small handmade touches, wrapped with care and delivered with your words.
           </p>
@@ -39,19 +50,19 @@
         </div>
       </section>
 
-      <section class="how-it-works section" aria-labelledby="how-title">
+      <section id="how-it-works" class="how-it-works section" aria-labelledby="how-title">
         <div class="section-inner">
-          <h2 id="how-title" class="section-title">How it works</h2>
+          <h2 id="how-title" class="section-title plush-title">How it works</h2>
           <ol class="steps" aria-label="How ENKUNESH gifting works">
-            <li class="step-card">
+            <li class="step-card reveal">
               <span class="step-icon" aria-hidden="true">🎁</span>
               <h3>You pick a gift</h3>
             </li>
-            <li class="step-card">
+            <li class="step-card reveal">
               <span class="step-icon" aria-hidden="true">🧶</span>
               <h3>We wrap it and write your note</h3>
             </li>
-            <li class="step-card">
+            <li class="step-card reveal">
               <span class="step-icon" aria-hidden="true">✉️</span>
               <h3>You send it</h3>
             </li>
@@ -59,39 +70,39 @@
         </div>
       </section>
 
-      <section class="products section" aria-labelledby="products-title">
+      <section id="gift-examples" class="products section" aria-labelledby="products-title">
         <div class="section-inner">
-          <h2 id="products-title" class="section-title">What your gift may include</h2>
+          <h2 id="products-title" class="section-title plush-title">What your gift may include</h2>
           <div class="products-grid">
-            <article class="product-card">
+            <article class="product-card reveal">
               <span class="example-tag">Example</span>
               <img src="./public/products/candy-wrapped-jelly.jpg" alt="Example wrapped jelly candies included in a package" loading="lazy" />
             </article>
-            <article class="product-card">
+            <article class="product-card reveal">
               <span class="example-tag">Example</span>
               <img src="./public/products/candy-bouquet.jpg" alt="Example mini candy bouquet wrapping style" loading="lazy" />
             </article>
-            <article class="product-card">
+            <article class="product-card reveal">
               <span class="example-tag">Example</span>
               <img src="./public/products/note-youre-important.jpg" alt="Example handwritten encouraging note card" loading="lazy" />
             </article>
-            <article class="product-card">
+            <article class="product-card reveal">
               <span class="example-tag">Example</span>
               <img src="./public/products/wish-card.jpg" alt="Example handmade wish card with decorative detail" loading="lazy" />
             </article>
-            <article class="product-card">
+            <article class="product-card reveal">
               <span class="example-tag">Example</span>
               <img src="./public/products/crochet-cookie-keychain.jpg" alt="Example crocheted cookie keychain" loading="lazy" />
             </article>
-            <article class="product-card">
+            <article class="product-card reveal">
               <span class="example-tag">Example</span>
               <img src="./public/products/sunflower-daisy-keychains.jpg" alt="Example sunflower and daisy crochet keychains" loading="lazy" />
             </article>
-            <article class="product-card">
+            <article class="product-card reveal">
               <span class="example-tag">Example</span>
               <img src="./public/products/flower-keychains.jpg" alt="Example soft flower crochet keychains" loading="lazy" />
             </article>
-            <article class="product-card">
+            <article class="product-card reveal">
               <span class="example-tag">Example</span>
               <img src="./public/products/sticky-note-smile.jpg" alt="Example handwritten sticky note saying do not forget to smile" loading="lazy" />
             </article>
@@ -101,18 +112,27 @@
       </section>
     </main>
 
-    <footer class="site-footer section" aria-labelledby="footer-title">
+    <footer id="footer" class="site-footer section" aria-labelledby="footer-title">
       <div class="section-inner footer-inner">
-        <h2 id="footer-title" class="section-title">Made to feel personal</h2>
+        <h2 id="footer-title" class="section-title plush-title">Made to feel personal</h2>
         <p>
           ENKUNESH prepares each gift with warm details so your person receives something thoughtful,
           beautiful, and ready to open.
         </p>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#main-content">Home</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#gift-examples">Gift examples</a>
+          <a class="order-now" href="#" rel="noopener noreferrer">Order now</a>
+        </nav>
+
         <div class="footer-actions">
           <a class="btn btn-primary order-now" href="#" rel="noopener noreferrer">Order now</a>
           <a class="telegram-link" href="https://t.me/+sn2XE3ZtCfo4YTNk" target="_blank" rel="noopener noreferrer"
             >Join our Telegram channel</a
           >
+          <a class="phone-link" id="phone-link" href="tel:+0000000000">Call us</a>
         </div>
       </div>
     </footer>
