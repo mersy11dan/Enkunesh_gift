@@ -34,11 +34,13 @@
 #
 # ANIMATION RULES
 # 1) Animate only transform and opacity.
-# 2) Background motifs must be individual candy/flower/note shapes (not photos).
-# 3) Floating count: 10–14 items; duration: 14s–26s; gentle side sway.
-# 4) Product cards get hover lift + staggered reveal on scroll.
-# 5) Pause continuous animations when the tab is hidden.
-# 6) Reduced motion: static motifs, no continuous drift, no hover motion.
+# 2) Background motifs must be individual candy/flower/note/petal shapes (not photos).
+# 3) Use Pinterest snowfall style: multi-depth layers (far/mid/near), soft petal sway,
+#    ease-in-out drift, varying size/opacity/speed for dreamy parallax depth.
+# 4) Floating count ~18–24 across layers; far slower/smaller, near faster/larger.
+# 5) Product cards get hover lift + staggered reveal on scroll.
+# 6) Pause continuous animations when the tab is hidden.
+# 7) Reduced motion: static motifs, no continuous drift, no hover motion.
 #
 # FUTURE:
 # - Add dark-mode tokens when needed.
