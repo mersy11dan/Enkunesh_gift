@@ -1,2 +1,5 @@
-# Enkunesh_gift
-A place where girls can find thoughtful and affordable gifts for their friends and loved ones. We offer a variety of gift packages perfect for birthdays, special occasions, or simply making someone feel appreciated. Our goal is to make gift-giving beautiful, meaningful, and affordable. More gift options coming soon!
+# Enkunesh
+
+A small shop for Enkunesh jewelry and gifts. Handmade pieces, traditional keepsakes, and gift boxes, with the line “A little gift, a lot of love.”
+
+Prices and the channel link live in `products.js` (`TELEGRAM_URL`). The shop runs in the browser: sign-in, cart, and orders stay in localStorage. Payment is a bank or Telebirr transfer plus a screenshot, not a live payment API.

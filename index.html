@@ -5,318 +5,291 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="ENKUNESH creates warm, handmade-feeling gift packages that arrive wrapped with a handwritten note."
+      content="Enkunesh makes handmade jewelry and gift boxes in Addis Ababa. A little gift, a lot of love."
     />
-    <title>ENKUNESH | Handmade Gift Packages</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <meta name="theme-color" content="#7A1F2B" />
+    <title>Enkunesh | Jewelry and gifts</title>
     <link rel="stylesheet" href="./styles.css" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-
-    <div class="floating-bg" aria-hidden="true" id="floating-bg"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
-      <div class="section-inner header-inner">
-        <a class="header-brand" href="#main-content">ENKUNESH</a>
-        <nav class="header-nav" aria-label="Primary">
-          <a href="#how-it-works">How it works</a>
-          <a href="#packages">Packages</a>
-          <a href="#gift-examples">Gift examples</a>
-          <a href="#footer">Contact</a>
+      <div class="header-bar">
+        <a class="brand" href="#top">
+          <span class="visually-hidden">Enkunesh, home</span>
+          <span class="brand-word" aria-hidden="true">
+            <span class="brand-depth">Enkunesh</span>
+            <span class="brand-face">Enkunesh</span>
+          </span>
+          <span class="brand-am" lang="am">እንቁነሽ</span>
+        </a>
+
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+          <a href="#shop">Shop</a>
+          <a href="#story">How it works</a>
+          <a data-telegram target="_blank" rel="noopener noreferrer">Telegram</a>
         </nav>
+
+        <div class="header-actions">
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+            Menu
+          </button>
+          <div class="account">
+            <button id="account-btn" type="button" aria-haspopup="dialog">
+              <span id="account-avatar" class="avatar" hidden></span>
+              <span id="account-name">Sign in</span>
+            </button>
+            <div id="account-pop" class="pop" hidden>
+              <p id="account-email"></p>
+              <button id="sign-out" type="button">Sign out</button>
+            </div>
+          </div>
+          <button id="cart-btn" type="button" aria-haspopup="dialog" aria-label="Open cart, 0 items">
+            <span aria-hidden="true">Cart</span>
+            <span id="cart-count" class="count" aria-hidden="true">0</span>
+          </button>
+        </div>
       </div>
     </header>
 
-    <main id="main-content" class="site-main">
-      <section class="hero section" aria-labelledby="hero-title">
-        <div class="section-inner hero-inner">
-          <p class="eyebrow">Thoughtful gifting, ready to send</p>
-          <h1 id="hero-title" class="brand-title plush-title">ENKUNESH</h1>
-          <p class="hero-tagline">
-            Small handmade touches, wrapped with care and delivered with your words.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary order-now" href="#" rel="noopener noreferrer">Order now</a>
-            <!-- FUTURE: Replace this disabled control with a real shop entry point once e-commerce is ready. -->
-            <button class="btn btn-secondary" type="button" disabled aria-disabled="true">
-              Shop (coming soon)
-            </button>
+    <main id="main">
+      <div id="view-home">
+        <section class="hero" id="top" aria-labelledby="hero-title">
+          <div class="hero-frame">
+            <p class="eyebrow hero-kicker">Jewelry and gifts · Addis Ababa</p>
+            <h1 id="hero-title">
+              <span class="visually-hidden">Enkunesh</span>
+              <span class="wordmark" aria-hidden="true">
+                <span class="depth d1">Enkunesh</span>
+                <span class="depth d2">Enkunesh</span>
+                <span class="depth d3">Enkunesh</span>
+                <span class="face">Enkunesh</span>
+              </span>
+              <span class="hero-am" lang="am">እንቁነሽ</span>
+            </h1>
+            <p class="tagline">A little gift, a lot of love</p>
+            <div class="hero-actions">
+              <a class="btn btn-cream" href="#shop">Shop the collection</a>
+              <a class="btn btn-ghost" data-telegram target="_blank" rel="noopener noreferrer">Message us on Telegram</a>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section id="how-it-works" class="how-it-works section" aria-labelledby="how-title">
-        <div class="section-inner">
-          <h2 id="how-title" class="section-title plush-title">How it works</h2>
-          <ol class="steps" aria-label="How ENKUNESH gifting works">
-            <li class="step-card reveal">
-              <span class="step-icon" aria-hidden="true">🎁</span>
-              <h3>You pick a gift</h3>
-            </li>
-            <li class="step-card reveal">
-              <span class="step-icon" aria-hidden="true">🧶</span>
-              <h3>We wrap it and write your note</h3>
-            </li>
-            <li class="step-card reveal">
-              <span class="step-icon" aria-hidden="true">✉️</span>
-              <h3>You send it</h3>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section id="packages" class="packages section" aria-labelledby="packages-title">
-        <div class="section-inner">
-          <h2 id="packages-title" class="section-title plush-title">Packages</h2>
-          <p class="section-lead">Choose a package, and we will wrap it with care and your words.</p>
-          <ul class="packages-grid">
-            <li>
-              <article class="package-card">
-                <div class="package-media">
-                  <img
-                    src="./public/products/essential-female.webp"
-                    alt="Pink lipstick beside an open blush compact, a set of women's beauty essentials"
-                    width="1200"
-                    height="800"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-                <div class="package-body">
-                  <h3>Essential products (female)</h3>
-                  <p>Soft self-care and beauty essentials, gathered so she can slow down and feel looked after.</p>
-                  <a
-                    class="btn btn-primary order-now"
-                    href="https://t.me/+sn2XE3ZtCfo4YTNk"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Order Essential products (female)"
-                    >Order</a
-                  >
-                </div>
-              </article>
-            </li>
-            <li>
-              <article class="package-card">
-                <div class="package-media">
-                  <img
-                    src="./public/products/handmade.webp"
-                    alt="Handmade crochet flower bouquets in yellow, pink, purple, and blue"
-                    width="1200"
-                    height="800"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-                <div class="package-body">
-                  <h3>Handmade things</h3>
-                  <p>Crochet and other handmade pieces, made slowly and sent with the warmth of careful hands.</p>
-                  <a
-                    class="btn btn-primary order-now"
-                    href="https://t.me/+sn2XE3ZtCfo4YTNk"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Order Handmade things"
-                    >Order</a
-                  >
-                </div>
-              </article>
-            </li>
-            <li>
-              <article class="package-card">
-                <div class="package-media">
-                  <img
-                    src="./public/products/moms-package.webp"
-                    alt="A diaper cake with baby socks beside pink baby onesies and other baby clothes"
-                    width="1023"
-                    height="681"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-                <div class="package-body">
-                  <h3>Mom's package</h3>
-                  <p>Diapers, baby clothes, and the small comforts a new mother reaches for in the early days.</p>
-                  <p class="photo-credit">
-                    Photo by
-                    <a href="https://www.flickr.com/photos/emmyboop/4134507476">Emily Stanchfield</a>,
-                    <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.
-                  </p>
-                  <a
-                    class="btn btn-primary order-now"
-                    href="https://t.me/+sn2XE3ZtCfo4YTNk"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Order Mom's package"
-                    >Order</a
-                  >
-                </div>
-              </article>
-            </li>
-            <li>
-              <article class="package-card">
-                <div class="package-media">
-                  <img
-                    src="./public/products/traditional-jebena.webp"
-                    alt="Ethiopian jebena coffee pot with patterned cups on a woven basket tray"
-                    width="1200"
-                    height="800"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-                <div class="package-body">
-                  <h3>Traditional package</h3>
-                  <p>Ethiopian traditional gifts, from a jebena coffee set to woven baskets, shared the way home would share them.</p>
-                  <p class="photo-credit">
-                    Photo by
-                    <a href="https://commons.wikimedia.org/wiki/File:Coffee_ceremony_of_Ethiopia_and_Eritrea_4.jpg">ProtoplasmaKid</a>,
-                    resized,
-                    <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
-                  </p>
-                  <a
-                    class="btn btn-primary order-now"
-                    href="https://t.me/+sn2XE3ZtCfo4YTNk"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Order Traditional package"
-                    >Order</a
-                  >
-                </div>
-              </article>
-            </li>
-            <li>
-              <article class="package-card">
-                <div class="package-media">
-                  <img
-                    src="./public/products/essential-male.webp"
-                    alt="Men's grooming set with a razor, shaving brush, mirror, and shaving soap"
-                    width="1173"
-                    height="782"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-                <div class="package-body">
-                  <h3>Essential package (male)</h3>
-                  <p>Simple grooming essentials for him, chosen to feel useful, clean, and ready to give.</p>
-                  <a
-                    class="btn btn-primary order-now"
-                    href="https://t.me/+sn2XE3ZtCfo4YTNk"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Order Essential package (male)"
-                    >Order</a
-                  >
-                </div>
-              </article>
-            </li>
-            <li>
-              <article class="package-card">
-                <div class="package-media">
-                  <img
-                    src="./public/products/digital-cinema.webp"
-                    alt="A striped popcorn box spilled open beside a red cinema ticket and a strip of film"
-                    width="1200"
-                    height="800"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-                <div class="package-body">
-                  <h3>Digital packages</h3>
-                  <p>Cinema packages, gift vouchers, and other digital treats for a night out you can send from anywhere.</p>
-                  <a
-                    class="btn btn-primary order-now"
-                    href="https://t.me/+sn2XE3ZtCfo4YTNk"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Order Digital packages"
-                    >Order</a
-                  >
-                </div>
-              </article>
-            </li>
-          </ul>
-          <p class="packages-credits"><a href="./public/products/CREDITS.md">Image credits</a></p>
-        </div>
-      </section>
-
-      <section id="gift-examples" class="products section" aria-labelledby="products-title">
-        <div class="section-inner">
-          <h2 id="products-title" class="section-title plush-title">What your gift may include</h2>
-          <div class="products-grid">
-            <article class="product-card reveal">
-              <span class="example-tag">Example</span>
-              <img src="./assets/products/candy-wrapped-jelly.jpg" alt="Example wrapped jelly candies included in a package" loading="lazy" />
-            </article>
-            <article class="product-card reveal">
-              <span class="example-tag">Example</span>
-              <img src="./assets/products/candy-bouquet.jpg" alt="Example mini candy bouquet wrapping style" loading="lazy" />
-            </article>
-            <article class="product-card reveal">
-              <span class="example-tag">Example</span>
-              <img src="./assets/products/note-youre-important.jpg" alt="Example handwritten encouraging note card" loading="lazy" />
-            </article>
-            <article class="product-card reveal">
-              <span class="example-tag">Example</span>
-              <img src="./assets/products/wish-card.jpg" alt="Example handmade wish card with decorative detail" loading="lazy" />
-            </article>
-            <article class="product-card reveal">
-              <span class="example-tag">Example</span>
-              <img src="./assets/products/crochet-cookie-keychain.jpg" alt="Example crocheted cookie keychain" loading="lazy" />
-            </article>
-            <article class="product-card reveal">
-              <span class="example-tag">Example</span>
-              <img src="./assets/products/sunflower-daisy-keychains.jpg" alt="Example sunflower and daisy crochet keychains" loading="lazy" />
-            </article>
-            <article class="product-card reveal">
-              <span class="example-tag">Example</span>
-              <img src="./assets/products/flower-keychains.jpg" alt="Example soft flower crochet keychains" loading="lazy" />
-            </article>
-            <article class="product-card reveal">
-              <span class="example-tag">Example</span>
-              <img src="./assets/products/sticky-note-smile.jpg" alt="Example handwritten sticky note saying do not forget to smile" loading="lazy" />
-            </article>
+        <section id="shop" class="section shop" aria-labelledby="shop-title">
+          <div class="section-inner">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">The shop</p>
+                <h2 id="shop-title">Pieces to give, or to keep</h2>
+              </div>
+              <div class="filters" role="toolbar" aria-label="Filter by category">
+                <button type="button" class="chip is-active" data-filter="All" aria-pressed="true">All</button>
+                <button type="button" class="chip" data-filter="Gift boxes" aria-pressed="false">Gift boxes</button>
+                <button type="button" class="chip" data-filter="Accessories" aria-pressed="false">Accessories</button>
+                <button type="button" class="chip" data-filter="Traditional pieces" aria-pressed="false">Traditional pieces</button>
+              </div>
+            </div>
+            <div id="product-grid" class="product-grid"></div>
           </div>
-          <p class="products-note">Every package is unique, so contents may vary.</p>
+        </section>
+
+        <section id="story" class="section story" aria-labelledby="story-title">
+          <div class="section-inner">
+            <p class="eyebrow">How it works</p>
+            <h2 id="story-title">Three quiet steps</h2>
+            <ol class="steps">
+              <li class="step">
+                <span class="step-num" aria-hidden="true">1</span>
+                <h3>Choose a piece</h3>
+                <p>Browse the shop and pick what feels right. Gift boxes, jewelry, and traditional pieces.</p>
+              </li>
+              <li class="step">
+                <span class="step-num" aria-hidden="true">2</span>
+                <h3>Send the total</h3>
+                <p>Pay by bank transfer or Telebirr, then upload a screenshot so we can match it to your order.</p>
+              </li>
+              <li class="step">
+                <span class="step-num" aria-hidden="true">3</span>
+                <h3>We prepare it</h3>
+                <p>You receive an order number. We wrap the gift and arrange delivery with you.</p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <section id="telegram" class="telegram-band" aria-labelledby="telegram-title">
+          <div class="section-inner telegram-inner">
+            <p class="eyebrow">The channel</p>
+            <h2 id="telegram-title">See more on Telegram</h2>
+            <p>
+              New jewelry and gift boxes land on the channel first, often before they are listed here.
+              That is also the fastest way to ask about a piece.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-cream" data-telegram target="_blank" rel="noopener noreferrer">Open the channel</a>
+            </div>
+            <p class="ask-line">
+              <a data-telegram target="_blank" rel="noopener noreferrer">Questions? Message us on Telegram</a>
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <div id="view-product" class="section" hidden>
+        <div class="section-inner">
+          <a class="text-back" id="back-to-shop" href="#shop">Back to shop</a>
+          <article id="product-root" class="detail"></article>
         </div>
-      </section>
+      </div>
+
+      <div id="view-checkout" class="section" hidden>
+        <div class="section-inner checkout-layout">
+          <div>
+            <a class="text-back" href="#shop">Back to shop</a>
+            <h2 id="checkout-title">Checkout</h2>
+            <p class="lede">Tell us where to send it, then pay by transfer and upload your screenshot.</p>
+            <form id="checkout-form" novalidate>
+              <fieldset>
+                <legend>Delivery</legend>
+                <div class="fields">
+                  <label>
+                    Full name
+                    <input id="delivery-name" name="name" autocomplete="name" required />
+                  </label>
+                  <label>
+                    Phone
+                    <input id="delivery-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required />
+                  </label>
+                  <label>
+                    City
+                    <input id="delivery-city" name="city" autocomplete="address-level2" value="Addis Ababa" required />
+                  </label>
+                  <label class="span-2">
+                    Address
+                    <input id="delivery-address" name="address" autocomplete="street-address" required />
+                  </label>
+                  <label class="span-2">
+                    Note <span class="optional">(optional)</span>
+                    <textarea id="delivery-note" name="note" rows="3"></textarea>
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Payment</legend>
+                <p class="hint">Transfer the exact total, then upload a screenshot of the payment.</p>
+                <div class="pay-options">
+                  <label class="pay-option">
+                    <input id="pay-bank" type="radio" name="payment" value="bank" checked />
+                    Bank transfer
+                  </label>
+                  <label class="pay-option">
+                    <input id="pay-telebirr" type="radio" name="payment" value="telebirr" />
+                    Telebirr
+                  </label>
+                </div>
+                <dl id="pay-details" class="pay-details"></dl>
+                <label class="upload">
+                  <span>Payment screenshot</span>
+                  <input id="receipt" name="receipt" type="file" accept="image/*" />
+                </label>
+                <div id="receipt-preview-wrap" class="receipt-preview" hidden>
+                  <img id="receipt-preview" alt="Preview of your payment screenshot" />
+                  <button id="receipt-clear" type="button">Remove screenshot</button>
+                </div>
+              </fieldset>
+
+              <p id="checkout-error" class="form-error" role="alert" hidden></p>
+              <button id="place-order" class="btn btn-wine" type="submit">Place order</button>
+            </form>
+          </div>
+          <aside class="summary" aria-labelledby="summary-title">
+            <h3 id="summary-title">Your order</h3>
+            <div id="checkout-summary"></div>
+          </aside>
+        </div>
+      </div>
+
+      <div id="view-order" class="section" hidden>
+        <div class="section-inner order-wrap">
+          <article id="order-root" class="order-card" aria-live="polite"></article>
+        </div>
+      </div>
     </main>
 
-    <footer id="footer" class="site-footer section" aria-labelledby="footer-title">
+    <footer class="site-footer">
       <div class="section-inner footer-inner">
-        <h2 id="footer-title" class="section-title plush-title">Made to feel personal</h2>
-        <p>
-          ENKUNESH prepares each gift with warm details so your person receives something thoughtful,
-          beautiful, and ready to open.
-        </p>
-
-        <nav class="footer-nav" aria-label="Footer">
-          <a href="#main-content">Home</a>
-          <a href="#how-it-works">How it works</a>
-          <a href="#packages">Packages</a>
-          <a href="#gift-examples">Gift examples</a>
-          <a class="order-now" href="#" rel="noopener noreferrer">Order now</a>
-        </nav>
-
-        <div class="footer-actions">
-          <a class="btn btn-primary order-now" href="#" rel="noopener noreferrer">Order now</a>
-          <a class="telegram-link" href="https://t.me/+sn2XE3ZtCfo4YTNk" target="_blank" rel="noopener noreferrer"
-            >Join our Telegram channel</a
-          >
-          <a class="phone-link" id="phone-link" href="tel:+0000000000">Call us</a>
+        <div>
+          <p class="footer-brand">Enkunesh <span lang="am">እንቁነሽ</span></p>
+          <p>A little gift, a lot of love.</p>
         </div>
+        <nav aria-label="Footer">
+          <a href="#top">Home</a>
+          <a href="#shop">Shop</a>
+          <a href="#story">How it works</a>
+          <a data-telegram target="_blank" rel="noopener noreferrer">Telegram</a>
+        </nav>
+        <p class="ask-line">
+          <a data-telegram target="_blank" rel="noopener noreferrer">Questions? Message us on Telegram</a>
+        </p>
       </div>
     </footer>
 
-    <script src="./main.js" defer></script>
+    <div id="backdrop" class="backdrop" hidden></div>
+
+    <div
+      id="auth-modal"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="auth-title"
+      hidden
+    >
+      <div class="modal-card">
+        <button id="auth-close" class="icon-close" type="button" aria-label="Close sign in">×</button>
+        <h2 id="auth-title">Sign in</h2>
+        <p id="auth-lead" class="hint">Sign in so we can keep your order with your name.</p>
+        <form id="auth-form">
+          <div id="auth-name-wrap" hidden>
+            <label for="auth-name">Your name</label>
+            <input id="auth-name" name="name" autocomplete="name" />
+          </div>
+          <label for="auth-email">Email</label>
+          <input id="auth-email" name="email" type="text" inputmode="email" autocomplete="username" required />
+          <label for="auth-password">Password</label>
+          <input id="auth-password" name="password" type="password" autocomplete="current-password" required />
+          <p id="auth-error" class="form-error" role="alert" hidden></p>
+          <button id="auth-submit" class="btn btn-wine" type="submit">Sign in</button>
+        </form>
+        <button id="auth-toggle" class="text-button" type="button">Create an account</button>
+      </div>
+    </div>
+
+    <aside
+      id="cart-drawer"
+      class="drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cart-title"
+      aria-hidden="true"
+      inert
+    >
+      <div class="drawer-head">
+        <h2 id="cart-title">Your cart</h2>
+        <button id="cart-close" class="icon-close" type="button" aria-label="Close cart">×</button>
+      </div>
+      <div id="cart-body" class="drawer-body"></div>
+      <div class="drawer-foot">
+        <p class="total-row"><span>Total</span> <strong id="cart-total">0 ETB</strong></p>
+        <button id="checkout-btn" class="btn btn-wine" type="button">Checkout</button>
+      </div>
+    </aside>
+
+    <div id="live" class="visually-hidden" aria-live="polite"></div>
+
+    <script src="./products.js"></script>
+    <script src="./main.js"></script>
   </body>
 </html>
