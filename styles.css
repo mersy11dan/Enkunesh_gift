@@ -23,16 +23,15 @@
 }
 
 :root {
-  --wine: #7a1f2b;
-  --wine-deep: #4e1520;
-  --wine-ink: #2c0c12;
+  --wine: #541018;
+  --wine-deep: #3a0b11;
+  --wine-ink: #21070b;
   --cream: #f5ebdd;
   --cream-deep: #e8d9c6;
   --paper: #fff8f0;
   --ink: #241416;
   --muted: #5c3e42;
   --line: #dccbb6;
-  --focus: #0e3a78;
   --header: 4.6rem;
   --max: 1120px;
   --font-display: "Fraunces", "Iowan Old Style", Palatino, "Palatino Linotype", serif;
@@ -104,7 +103,7 @@ p { margin: 0; }
 :focus { outline: none; }
 
 :focus-visible {
-  outline: 3px solid var(--focus);
+  outline: 3px solid var(--wine);
   outline-offset: 3px;
 }
 
@@ -328,9 +327,9 @@ p { margin: 0; }
   top: 0;
 }
 
-.wordmark .d1 { color: #2a0a10; transform: translate(10px, 10px); }
-.wordmark .d2 { color: #4a121c; transform: translate(6px, 6px); }
-.wordmark .d3 { color: #611823; transform: translate(3px, 3px); }
+.wordmark .d1 { color: #140407; transform: translate(10px, 10px); }
+.wordmark .d2 { color: #2a080e; transform: translate(6px, 6px); }
+.wordmark .d3 { color: #3d0c14; transform: translate(3px, 3px); }
 .wordmark .face { position: relative; color: var(--cream); }
 
 .hero-am {

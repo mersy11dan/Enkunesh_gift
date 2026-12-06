@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect x="5" y="5" width="24" height="24" fill="#2C0C12"/>
-  <rect x="2" y="2" width="24" height="24" fill="#7A1F2B"/>
+  <rect x="5" y="5" width="24" height="24" fill="#21070B"/>
+  <rect x="2" y="2" width="24" height="24" fill="#541018"/>
   <text x="14" y="20" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#F5EBDD">E</text>
 </svg>
